@@ -53,8 +53,8 @@ For my 7th and final area, I think the base ought to have some kind of central _
 
 Having now come up with 7 workable areas, tentatively I think I'm going to present them to the player in the following order:
 1. _**"Shipping"**_: Starting area, safe, no enemies (except for maybe one Grunt who spawns with his back turned to the player, easy ambush fodder)
-2. _**"Prison"**_: Tight corners, several small skirmishes in which dogs spawn in open prison cells, then surprise-attack the player from around corners (since dogs have to close distance to attack, giving them this ambush advantage isn't cheap). At least one key is hidden here to unlock a secret in another area. Also introduce Ogres if the player finds the Warden's Office, since the warden is an Ogre.
-3. _**"Computing"**_: Claustrophobic hallways, introduce Enforcers. Player can weave between computer towers to try and outsmart the Enforcers.
+2. _**"Computing"**_: Claustrophobic hallways, introduce Enforcers. Player can weave between computer towers to try and outsmart the Enforcers.
+3. _**"Prison"**_: Tight corners, several small skirmishes in which dogs spawn in open prison cells, then surprise-attack the player from around corners (since dogs have to close distance to attack, giving them this ambush advantage isn't cheap). At least one key is hidden here to unlock a secret in another area. Also introduce Ogres if the player finds the Warden's Office, since the warden is an Ogre.
 4. _**"Command Center"**_: One big encounter against Grunts, Enforcers and Dogs, scattered cover here and there but overall relatively open area.
 5. _**"Observatory"**_: Relatively small skirmish against a small squadron of Enforcers. Player has a keen vantage point of the next area from here, has time to get their bearings and prepare.
 6. _**"Waste Disposal"**_: Cross-chasm gunfight against Grunts, Enforcers and at least one Ogre, neither party capable of crossing the river of toxic waste (except the player if he finds the Envirosuit, in which case some extra goodies can be found on the enemy's side. which is directly below where the Observatory was)
