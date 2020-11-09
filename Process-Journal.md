@@ -17,6 +17,10 @@ As such, although they don't fill the roles perfectly, I believe the four enemie
 * _Melee_/_Heavy_: Ogre
 * _Swarmer_: Dog
 
+
+***
+
+
 **Entry 2, November 8th, 2020: Area Planning**
 
 Full disclosure: Normally, when I write these process journal posts, I do the work ahead of time and then report on it later. However, in the case of this entry, I'll be brainstorming what Outpost Zeta's areas should look like while simultaneously writing this post about it.
