@@ -59,3 +59,19 @@ Having now come up with 7 workable areas, tentatively I think I'm going to prese
 5. _**"Observatory"**_: Relatively small skirmish against a small squadron of Enforcers. Player has a keen vantage point of the next area from here, has time to get their bearings and prepare.
 6. _**"Waste Disposal"**_: Cross-chasm gunfight against Grunts, Enforcers and at least one Ogre, neither party capable of crossing the river of toxic waste (except the player if he finds the Envirosuit, in which case some extra goodies can be found on the enemy's side. which is directly below where the Observatory was)
 7. _**"Engineering"**_: Climactic battle against several Ogres, leads into escape via slipgate (in my mind, it makes sense that the slipgate would be here because of course the most power-intensive device on the entire Outpost would be near Engineering where all the power is made)
+
+---
+
+**Entry 3, November 9th, 2020: Bubble Diagram**
+
+Today I attempted to create a simple bubble diagram to visualize how the 7 areas I came up with yesterday should connect to each other.
+
+I uploaded an image of that diagram to my repository, and will display that image here (though you can also find it by clicking on the dedicated "Bubble Diagram" page in this wiki).
+
+![outpost zeta bubble diagram](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/outpost%20zeta%20bubble%20diagram.png?raw=true)
+
+As you can see, it lacks for detail in a few places. In particular, it's notable that I've only come up with 2 secret areas so far, and I'm vague on how exactly each is accessed. 
+
+As it is now, you're probably assuming that my intention is for the key in the Warden's Office to unlock the Envirosuit in Waste Disposal which grants access to Observatory Ground Floor, but the truth is I'm not 100% sure I want those two to connect yet. Those are just the only two secrets I've solidly come up with so far. 
+
+Though, I will say I'm fairly sure those will be the only two _major_ secrets, which is why I've allowed myself not to bother with pre-planning the others. For now, I figure any other secrets I include in this level will be minor bonuses peppered throughout the level that don't need entire bubble diagram slots to themselves at this stage.
