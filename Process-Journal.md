@@ -78,7 +78,7 @@ Though, I will say I'm fairly sure those will be the only two _major_ secrets, w
 
 ---
 
-**Entry 4, November 15th, 2020: Topdown Map & Gameplay Walkthrough #1: Area 6/Waste Disposal
+**Entry 4, November 15th, 2020: Topdown Map & Gameplay Walkthrough #1: Area 6/Waste Disposal**
 
 Today I made a rough draft of a 2D topdown map for the 6th area of Outpost Zeta, Waste Disposal, and provided a simple corresponding gameplay walkthrough. To be honest I expect this, and all areas, to change quite a bit before the map is finished, as I'm still relatively new to Quake 1 and I'm still learning what gameplay concepts do and don't translate into fun experiences in the Quake 1 engine. In addition, the exact layout of these areas will no doubt be greatly revised once I've figured out exactly how they all connect, an issue I chose to postpone for a later date when constructing my Bubble Diagram last week.
 
