@@ -75,3 +75,11 @@ As you can see, it lacks for detail in a few places. In particular, it's notable
 As it is now, you're probably assuming that my intention is for the key in the Warden's Office to unlock the Envirosuit in Waste Disposal which grants access to Observatory Ground Floor, but the truth is I'm not 100% sure I want those two to connect yet. Those are just the only two secrets I've solidly come up with so far. 
 
 Though, I will say I'm fairly sure those will be the only two _major_ secrets, which is why I've allowed myself not to bother with pre-planning the others. For now, I figure any other secrets I include in this level will be minor bonuses peppered throughout the level that don't need entire bubble diagram slots to themselves at this stage.
+
+---
+
+**Entry 4, November 15th, 2020: Topdown Map & Gameplay Walkthrough #1: Area 6/Waste Disposal
+
+Today I made a rough draft of a 2D topdown map for the 6th area of Outpost Zeta, Waste Disposal, and provided a simple corresponding gameplay walkthrough. To be honest I expect this, and all areas, to change quite a bit before the map is finished, as I'm still relatively new to Quake 1 and I'm still learning what gameplay concepts do and don't translate into fun experiences in the Quake 1 engine. In addition, the exact layout of these areas will no doubt be greatly revised once I've figured out exactly how they all connect, an issue I chose to postpone for a later date when constructing my Bubble Diagram last week.
+
+In any event, the topdown map in its current form is done and can be accessed [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Topdown-Maps-&-Gameplay-Walkthroughs), at the new dedicated Wiki page for 2D top-down maps and corresponding gameplay walkthroughs.
