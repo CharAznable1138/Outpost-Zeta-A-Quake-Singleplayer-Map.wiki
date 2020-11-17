@@ -80,6 +80,24 @@ Though, I will say I'm fairly sure those will be the only two _major_ secrets, w
 
 **Entry 4, November 15th, 2020: Topdown Map & Gameplay Walkthrough #1: Area 6/Waste Disposal**
 
-Today I made a rough draft of a 2D topdown map for the 6th area of Outpost Zeta, Waste Disposal, and provided a simple corresponding gameplay walkthrough. To be honest I expect this, and all areas, to change quite a bit before the map is finished, as I'm still relatively new to Quake 1 and I'm still learning what gameplay concepts do and don't translate into fun experiences in the Quake 1 engine. In addition, the exact layout of these areas will no doubt be greatly revised once I've figured out exactly how they all connect, an issue I chose to postpone for a later date when constructing my Bubble Diagram last week.
+Today I made a rough draft of a 2D topdown map for the 6th area of Outpost Zeta, Waste Disposal, and provided a simple corresponding gameplay walkthrough. To be honest I expect this, and all areas, to change quite a bit before the map is finished, as I'm still relatively new to _Quake_ 1 and I'm still learning what gameplay concepts do and don't translate into fun experiences in the _Quake_ 1 engine. In addition, the exact layout of these areas will no doubt be greatly revised once I've figured out exactly how they all connect, an issue I chose to postpone for a later date when constructing my Bubble Diagram last week.
 
 In any event, the topdown map in its current form is done and can be accessed [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Topdown-Maps-&-Gameplay-Walkthroughs), at the new dedicated Wiki page for 2D top-down maps and corresponding gameplay walkthroughs.
+
+---
+
+**Entry 5, November 16th, 2020: Topdown Map & Gameplay Walkthrough #1: Area 3/The Brig**
+
+Today I created another 2D topdown map rough draft and corresponding gameplay walkthrough, this time for Area 3, The Brig.
+
+I must admit I'm significantly more proud of this map than my previous one. 
+
+I had originally envisioned a basic layout of 3 halls, each with jail cells on either side out of which Dogs would ambush the player, but as I was trying to figure out how big each cell should be, I realized it would be better if the first two halls only had one row of cells each, then the final hall has two rows for extra challenge. This both solved the problem of overly large cells making me run out of hall space and added some extra design flavor at the same time.
+
+The button door was my first real "flash of inspiration" in my level designing experience thus far. It suddenly occurred to me that, without even thinking about it, I'd perfectly situated one of my jail cells to be visible from the Warden's Office with just the addition of one window. I realized I could have the player press the button, and simultaneously see the secret door they were opening.
+
+As if that wasn't cool enough, I then recalled "Hey, what about those two cells from the final hall I'm not currently using?" and then I realized I could be a tiny bit evil. When the player presses said button and opens said door, what they _don't_ see is that they've also opened two more doors, releasing one last bonus wave of dogs to attack them on their way back to the first door.
+
+Generally, it's not good practice to have buttons trigger events that the player can't see from said button, but in this case I think it's a fun way to keep the player on their toes without going _too_ far into "evil" territory.
+
+Anyway, as with the previous map, you check out my new 2D map and its corresponding walkthrough [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Topdown-Maps-&-Gameplay-Walkthroughs).
