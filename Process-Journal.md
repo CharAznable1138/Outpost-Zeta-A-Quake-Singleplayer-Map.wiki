@@ -68,7 +68,7 @@ Today I attempted to create a simple bubble diagram to visualize how the 7 areas
 
 I uploaded an image of that diagram to my repository, and will display that image here (though you can also find it by clicking on the dedicated "Bubble Diagram" page in this wiki).
 
-![outpost zeta bubble diagram](https://i.ibb.co/zH8pZSt/outpost-zeta-bubble-diagram.png)
+![outpost zeta bubble diagram](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/outpost%20zeta%20bubble%20diagram.png?raw=true)
 
 As you can see, it lacks for detail in a few places. In particular, it's notable that I've only come up with 2 secret areas so far, and I'm vague on how exactly each is accessed. 
 
