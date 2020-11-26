@@ -1,4 +1,4 @@
-(NOTE: This page is a work in progress and isn't yet finished.)
+**(NOTE: This page is a work in progress and isn't yet finished.)**
 
 Here you will find some data about the intended scale of the architecture in Outpost Zeta, and a link to a short video walkthrough of the test map I created to determine these numbers.
 
