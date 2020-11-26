@@ -101,3 +101,13 @@ As if that wasn't cool enough, I then recalled "Hey, what about those two cells 
 Generally, it's not good practice to have buttons trigger events that the player can't see from said button, but in this case I think it's a fun way to keep the player on their toes without going _too_ far into "evil" territory.
 
 Anyway, as with the previous map, you check out my new 2D map and its corresponding walkthrough [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Topdown-Maps-&-Gameplay-Walkthroughs).
+
+---
+
+**Entry 6, November 25th, 2020: Metrics
+
+Today I began work on the Metrics page for the project wiki. Although the page isn't yet finished at this time, you can find what I have so far [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Metrics).
+
+I've created a basic testing map for the specific purpose of finding the necessary data for this page. This data is mainly for establishing a standard scale for Outpost Zeta so as to make sure the architecture has thought and consistency behind it rather than being randomly slapped together. So far, using this map, I've determined the Player's dimensions, the width of the narrowest hallway I want, the width of the standard hallway, the dimensions of the standard cover, the width of the standard doorway, the height of a standard jump upward, the height of a standard jump forward, and the height of a difficult jump/"sprint jump" forward. That's 8 data points down, 6 more I'll have to tackle later.
+
+In addition, when I do finish gathering all of this metric data, I will making a short Youtube video walkthrough of the test map showing them all in action and explaining briefly how I came to the conclusions I did. However, since that video doesn't exist yet, I can't provide a link to it yet. Hopefully I'll have it ready by the time I sit down to write my next journal entry.
