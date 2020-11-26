@@ -104,7 +104,7 @@ Anyway, as with the previous map, you check out my new 2D map and its correspond
 
 ---
 
-**Entry 6, November 25th, 2020: Metrics
+**Entry 6, November 25th, 2020: Metrics**
 
 Today I began work on the Metrics page for the project wiki. Although the page isn't yet finished at this time, you can find what I have so far [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Metrics).
 
