@@ -10,9 +10,9 @@ Here you will find some data about the intended scale of the architecture in Out
 6. Standard Upward Jump Height: 40 Quake units
 7. Standard Forward Jump Distance: 96 Quake units
 8. Difficult Forward Jump/"Sprint Jump" Distance: 192 Quake units
-9. 
-10. 
-11. 
-12. 
-13. 
-14. 
+9. Stair Step Height: 8 Quake units
+10. Maximum Ramp Angle: ~ 26.565°
+11. Ceiling Height (Basic Hallway/Room): 160 Quake units
+12. Ceiling Height (Confined Hallway/Small Room): 112 Quake units
+13. Short Hallway/Small Room Length: 256 Quake units
+14. Long Hallway/Large Room Length: 320 Quake units
