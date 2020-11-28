@@ -1,5 +1,3 @@
-**(NOTE: This page is a work in progress and isn't yet finished.)**
-
 Here you will find some data about the intended scale of the architecture in Outpost Zeta, and a link to a short video walkthrough of the test map I created to determine these numbers.
 
 1. **Player Height:** 56 Quake units, **Player Width:** 32 Quake units
@@ -16,3 +14,5 @@ Here you will find some data about the intended scale of the architecture in Out
 12. **Ceiling Height (Confined Hallway/Small Room):** 112 Quake units
 13. **Short Hallway/Small Room Length:** 256 Quake units
 14. **Long Hallway/Large Room Length:** 320 Quake units
+
+Video walkthrough of the test map I created to find these metrics can be found [here](https://youtu.be/OKf8MiZtjVY).
