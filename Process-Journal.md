@@ -111,3 +111,9 @@ Today I began work on the Metrics page for the project wiki. Although the page i
 I've created a basic testing map for the specific purpose of finding the necessary data for this page. This data is mainly for establishing a standard scale for Outpost Zeta so as to make sure the architecture has thought and consistency behind it rather than being randomly slapped together. So far, using this map, I've determined the Player's dimensions, the width of the narrowest hallway I want, the width of the standard hallway, the dimensions of the standard cover, the width of the standard doorway, the height of a standard jump upward, the height of a standard jump forward, and the height of a difficult jump/"sprint jump" forward. That's 8 data points down, 6 more I'll have to tackle later.
 
 In addition, when I do finish gathering all of this metric data, I will be making a short Youtube video walkthrough of the test map showing them all in action and explaining briefly how I came to the conclusions I did. However, since that video doesn't exist yet, I can't provide a link to it yet. Hopefully I'll have it ready by the time I sit down to write my next journal entry.
+
+---
+
+**Entry 7, November 27th, 2020: Metrics Continued**
+
+It seems I forgot to write in here yesterday when I found the remaining metrics. In any case, I found the remaining metrics yesterday, and today I recorded a short video walkthrough of the test map I created, in which I briefly explain the process behind how I came to each metric. As before, you can view the Metrics page of this project wiki [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Metrics), and you can now watch the aforementioned video walkthrough [here](https://youtu.be/OKf8MiZtjVY).
