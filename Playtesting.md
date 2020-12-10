@@ -25,6 +25,6 @@ As retrieving the Silver Key from this secret area is the only way to access my 
 
 # Takeaways
 
-1. Add more item pickups, especially health pickups.
-2. Make the method of entry to the Warden's Office stand out more, as accessing this area is the only way to access the second major secret area
-3. Add sounds to the cardboard box doors in the opening Storage area
+* Add more item pickups, especially health pickups.
+* Make the method of entry to the Warden's Office stand out more, as accessing this area is the only way to access the second major secret area
+* Add sounds to the cardboard box doors in the opening Storage area
