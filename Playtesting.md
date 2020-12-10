@@ -13,7 +13,7 @@ On this page, I will first present the results of each of the 3 playtests, and t
 # Playtest 3
 ![playtest form 3](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/images/playtest%20form%203.PNG?raw=true)
 
-# Summary / Takeaways
+# Summary
 
 As you can see, the common theme among all of my playtesters seems to be that, while they found the design of my level interesting, they didn't care for the high difficulty, and each of them cited a lack of item pickups as a major contributing factor to this high difficulty.
 
@@ -22,3 +22,9 @@ As such, an obvious takeaway would be to add more pickups, particularly in the r
 Another less obvious, but I think still important, takeaway is that my first major secret area, the Warden's Office, may be a little *too* secret. Not one of my playtesters discovered the hidden shootable wall just before the elevator, which reveals a button which opens the door to the Warden's Office.
 
 As retrieving the Silver Key from this secret area is the only way to access my second major secret area, the Observatory (Ground Floor), I think it would be worth while to make this secret stand out more so it will be easier to find (though, as in the previous takeaway, I wouldn't want to go too far in the opposite direction and make it stand out like a sore thumb).
+
+# Takeaways
+
+1. Add more item pickups, especially health pickups.
+2. Make the method of entry to the Warden's Office stand out more, as accessing this area is the only way to access the second major secret area
+3. Add sounds to the cardboard box doors in the opening Storage area
