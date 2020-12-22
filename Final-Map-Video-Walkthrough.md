@@ -10,4 +10,4 @@ There are other minor changes, but these are the important ones.
 
 Also, before you watch the walkthrough video, be warned that there was an unresolved error at the time of recording which caused two of the enemies in the final area to become stuck in midair upon teleporting in. Rest assured this error has since been resolved and you will not experience it should you decide to do me the courtesy of playing my map.
 
-That aside, the video walkthrough of the final map can be found and viewed here. Thank-you very much for your time and interest!
+That aside, the video walkthrough of the final map can be found and viewed [here](https://youtu.be/bkZpVEc6hBk). Thank-you very much for your time and interest!
