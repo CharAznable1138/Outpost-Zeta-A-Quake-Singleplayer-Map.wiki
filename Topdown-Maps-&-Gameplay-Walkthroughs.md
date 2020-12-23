@@ -5,7 +5,8 @@ The maps are labeled with blue numbers representing steps in the gameplay walkth
 ---
 
 The first map was made on November 15th, 2020, and is presented here:
-![2d topdown map of area 6, "Waste Disposal"](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/2d%20topdown%20maps/outpost%20zeta%202d%20topdown%20map%20for%20area%206.png?raw=true)
+
+![2d topdown map of area 6, "Waste Disposal"](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/images/outpost%20zeta%202d%20topdown%20map%20for%20area%206.png?raw=true)
 **Walkthrough:**
 1. The Player enters the map here (method of entry TBD).
 2. The Player falls under attack by two equivalent enemy forces on two fronts, each comprised of 1 Enforcer, 2 Grunts and 1 Ogre (this will be the first appearance of the Ogre enemy type if the player did not enter the Warden's Office in the previous Brig area). A cross-chasm firefight engages in which neither the Player nor the enemy forces can cross the toxic waste river.
@@ -19,7 +20,8 @@ The first map was made on November 15th, 2020, and is presented here:
 ---
 
 The second map was made on November 16th, 2020 and is presented here:
-![2d topdown map of area 3, "The Brig"](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/2d%20topdown%20maps/outpost%20zeta%202d%20topdown%20map%20for%20area%203.png?raw=true)
+
+![2d topdown map of area 3, "The Brig"](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/images/outpost%20zeta%202d%20topdown%20map%20for%20area%203.png?raw=true)
 **Walkthrough:**
 1. The Player enters the map through a door mounted in the indicated wall.
 2. The Player walks past two locked jail cells. These cells cannot be opened but contain 1 Dog enemy each, marking the first appearance of the Dog enemy type in Outpost Zeta. This serves to warn the player of the impending danger.
