@@ -130,4 +130,4 @@ Through this release, I intend to invite further playtesting to any interested p
 
 In addition, as FPS's have long been my favorite video game genre and I hope to become a professional designer in the not-too-distant future, hopefully any further feedback I receive on this map will serve as further learning opportunities to help me get better at designing maps for games like these, and just generally understanding how games like these are generally expected to flow, so that I can better serve the gaming community when I do finally enter the industry for real.
 
-This has been Max Garay, thanking you very much for your time and interest, and signing off.
+This has been Max G., thanking you very much for your time and interest, and signing off.
