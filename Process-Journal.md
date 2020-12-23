@@ -117,3 +117,17 @@ In addition, when I do finish gathering all of this metric data, I will be makin
 **Entry 7, November 27th, 2020: Metrics Continued**
 
 It seems I forgot to write in here yesterday when I found the remaining metrics. In any case, I found the remaining metrics yesterday, and today I recorded a short video walkthrough of the test map I created, in which I briefly explain the process behind how I came to each metric. As before, you can view the Metrics page of this project wiki [here](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/wiki/Metrics), and you can now watch the aforementioned video walkthrough [here](https://youtu.be/OKf8MiZtjVY).
+
+---
+
+**Entry 8, December 22nd, 2020: Finale & Reflection**
+
+Wow, it certainly has been a long time since I last posted in this journal! Normally, whenever I make a major update to a project of mine, I make a point of documenting that update both in a dedicated page and in my process journal, but this time it seems just about every major change I've made to this map over the past month, I neglected to document in the journal, and so they are only documented in their respective dedicated pages.
+
+That being said, as I write this particular entry, it is December 22nd, 2020. After making a few final touch-ups to my map and recording a new batch of screenshots (and 1 "flythrough" gif), which can now be seen in the [README](https://github.com/CharAznable1138/Outpost-Zeta-A-Quake-Singleplayer-Map/blob/main/README.md), I am about to release my map to the wider Quake community (or rather, just the Quake Mapping Discord for now).
+
+Through this release, I intend to invite further playtesting to any interested parties, and therefore I'm prepared to receive even more feedback on what works and, more importantly, what could be improved. I'm sure I'm bound to receive plenty of feedback of the latter type, this being only my second Quake map ever (and my first in the realm of singleplayer), and perhaps one day I'll come back to this map to make it the best it can be, but for now I think I've done about all I reasonably could have and I'm happy to release it in its current state. I met many hurdles over the course of developing this map, but what I've arrived it is, while certainly not a perfect map, a product I can be happy to have made.
+
+In addition, as FPS's have long been my favorite video game genre and I hope to become a professional designer in the not-too-distant future, hopefully any further feedback I receive on this map will serve as further learning opportunities to help me get better at designing maps for games like these, and just generally understanding how games like these are generally expected to flow, so that I can better serve the gaming community when I do finally enter the industry for real.
+
+This has been Max Garay, thanking you very much for your time and interest, and signing off.
